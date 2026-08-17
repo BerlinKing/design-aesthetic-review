@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Aesthetic Review"
+  short_description: "Evidence-based UI, UX, and aesthetic review"
+  default_prompt: "Use $design-aesthetic-review to review this design artifact and give evidence-based, prioritized improvements."
